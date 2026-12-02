@@ -1,7 +1,7 @@
 {
  "id": 99,
  "name": "Merged-主流订阅合集",
- "version": 29934934,
+ "version": 29936400,
  "author": "WorkBuddy merge tool",
  "categories": [
   {
@@ -27274,6 +27274,45 @@
       }
      ],
      "key": 849439357
+    },
+    {
+     "name": "全屏广告-Sigmob[广告商]",
+     "fastQuery": true,
+     "activityIds": "com.sigmob.sdk.base.common.PortraitTransparentAdActivity",
+     "rules": [
+      {
+       "key": 0,
+       "name": "跳过按钮",
+       "matches": "@[text=\"跳过\"][visibleToUser=true] <<(5-n) [id=\"ad_area\"] <<2 * -> View[index=parent.childCount.minus(1)][getChild(1).text=\"广告\"] <n [id=\"app\"] <<2 WebView <<4 [id=\"android:id/content\"]",
+       "snapshotUrls": "https://i.gkd.li/i/35687946",
+       "exampleUrls": "https://e.gkd.li/89a22351-7897-4ab2-8583-c5e84a6460d4"
+      },
+      {
+       "key": 1,
+       "name": "x按钮",
+       "matches": "@TextView[width<105 && height<105][text=\"\"] - [text=\"反馈\"][visibleToUser=true] < [id=\"ad_area\"] <<2 * -> View[index=parent.childCount.minus(1)][getChild(1).text=\"广告\"] <n [id=\"app\"] <<2 WebView <<4 [id=\"android:id/content\"]",
+       "snapshotUrls": [
+        "https://i.gkd.li/i/35688301",
+        "https://i.gkd.li/i/35688041"
+       ],
+       "exampleUrls": "https://e.gkd.li/454ff9fe-ba54-41ca-9e7e-7d1e5536d630"
+      }
+     ],
+     "key": 722865074
+    },
+    {
+     "name": "功能类-自动关闭看视频领奖励",
+     "desc": "检测[^观看视频 & $奖励] -> [下次再看]",
+     "rules": [
+      {
+       "fastQuery": true,
+       "activityIds": ".activity.my.mission.MissionActivity",
+       "matches": "[text^=\"观看视频\"][text$=\"奖励\"][visibleToUser=true] +2 * > LinearLayout > TextView[text=\"下次再看\"][clickable=true]",
+       "snapshotUrls": "https://i.gkd.li/i/35688580",
+       "exampleUrls": "https://e.gkd.li/42091f52-373e-49dd-b445-e4979f2dfb5b"
+      }
+     ],
+     "key": 1430322700
     }
    ]
   },
@@ -49729,8 +49768,9 @@
         "https://i.gkd.li/i/14782884",
         "https://i.gkd.li/i/12813235",
         "https://i.gkd.li/i/14782897",
-        "https://i.gkd.li/i/17182889"
-       ]
+        "https://i.gkd.li/i/35698900"
+       ],
+       "exampleUrls": "https://e.gkd.li/5c1d176a-8079-49fe-bd20-559e4f43273b"
       },
       {
        "key": 1,
@@ -49740,6 +49780,13 @@
       },
       {
        "key": 2,
+       "activityIds": "com.x.android.main.MainActivity",
+       "matches": "@[desc=\"广告选项\"][clickable=true] - [visibleToUser=false] >6 [text=\"广告\"]",
+       "snapshotUrls": "https://i.gkd.li/i/35698390",
+       "excludeSnapshotUrls": "https://e.gkd.li/ec4acf78-2425-4398-ae26-1da0a2f3e060"
+      },
+      {
+       "key": 3,
        "activityIds": "com.x.android.main.MainActivity",
        "matches": "[text^=\"Ad\" || getChild(0).text$=\"推广\"] <n [childCount>5] > [visibleToUser=true][desc=\"发帖选项\"]",
        "snapshotUrls": [
@@ -49766,11 +49813,15 @@
       {
        "key": 11,
        "preKeys": [
-        2
+        2,
+        3
        ],
        "activityIds": "com.x.android.main.MainActivity",
-       "matches": "@[clickable=true] > [visibleToUser=true][text^=\"我不喜\" || text^=\"屏蔽\" || text^=\"封鎖\" || text^=\"Block\"]",
-       "snapshotUrls": "https://i.gkd.li/i/29085445"
+       "matches": "@[clickable=true] > [visibleToUser=true][text^=\"我不喜\" || text^=\"屏蔽\" || text^=\"封鎖\" || text^=\"Block\" || text*=\"广告不感兴趣\"]",
+       "snapshotUrls": [
+        "https://i.gkd.li/i/29085445",
+        "https://i.gkd.li/i/35698497"
+       ]
       }
      ],
      "key": 1885983157
@@ -52425,6 +52476,29 @@
    ]
   },
   {
+   "id": "com.xcgl.chengla",
+   "name": "橙啦",
+   "groups": [
+    {
+     "name": "功能类-自动打卡",
+     "desc": "首页右上角[学习打卡]",
+     "matchTime": 16000,
+     "actionMaximum": 1,
+     "resetMatch": "app",
+     "rules": [
+      {
+       "fastQuery": true,
+       "activityIds": ".modules.MainActivity",
+       "matches": "[vid=\"homedaka_status\"][text=\"学习打卡\"] - ImageView < @[vid=\"ll_unclock\"][clickable=true] < [vid=\"viewfliper\"]",
+       "snapshotUrls": "https://i.gkd.li/i/35687027",
+       "exampleUrls": "https://e.gkd.li/255df8de-63bd-4b72-8997-694206b73be3"
+      }
+     ],
+     "key": 1076698776
+    }
+   ]
+  },
+  {
    "id": "com.xfani.app",
    "name": "稀饭动漫",
    "groups": [
@@ -54477,6 +54551,26 @@
       }
      ],
      "key": 1263686873
+    }
+   ]
+  },
+  {
+   "id": "com.xlkj.international.sunri",
+   "name": "Sunri",
+   "groups": [
+    {
+     "name": "全屏广告",
+     "desc": "x掉",
+     "rules": [
+      {
+       "fastQuery": true,
+       "activityIds": "com.ihd.ihardware.MainV2Activity",
+       "matches": "[vid=\"ad_close\"][clickable=true]",
+       "snapshotUrls": "https://i.gkd.li/i/35695694",
+       "exampleUrls": "https://e.gkd.li/d41f7e81-431f-4aa2-b524-4c034943ac57"
+      }
+     ],
+     "key": 290745790
     }
    ]
   },
