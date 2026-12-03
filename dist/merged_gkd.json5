@@ -1,7 +1,7 @@
 {
  "id": 99,
  "name": "Merged-主流订阅合集",
- "version": 29936400,
+ "version": 29938123,
  "author": "WorkBuddy merge tool",
  "categories": [
   {
@@ -18282,6 +18282,28 @@
    ]
   },
   {
+   "id": "com.fenbi.android.yingyu",
+   "name": "粉笔四六级",
+   "groups": [
+    {
+     "name": "功能类-每日自动[打卡]",
+     "desc": "点击1次[立即打卡]",
+     "rules": [
+      {
+       "fastQuery": true,
+       "actionMaximum": 1,
+       "resetMatch": "app",
+       "activityIds": ".tab.YYHomeActivity",
+       "matches": "[vid=\"signImmediatelyView\"][clickable=true]",
+       "snapshotUrls": "https://i.gkd.li/i/35741201",
+       "exampleUrls": "https://e.gkd.li/02d8e303-d974-4ceb-a5f4-7a4148f96a53"
+      }
+     ],
+     "key": 1517877908
+    }
+   ]
+  },
+  {
    "id": "com.fenbi.android.zhaojiao",
    "name": "粉笔教师",
    "groups": [
@@ -35721,6 +35743,27 @@
    ]
   },
   {
+   "id": "com.pangqing.weiqi101app",
+   "name": "101围棋",
+   "groups": [
+    {
+     "name": "更新提示",
+     "desc": "点击[取消]",
+     "matchTime": 10000,
+     "actionMaximum": 1,
+     "resetMatch": "app",
+     "rules": [
+      {
+       "activityIds": ".MainActivity",
+       "matches": "[desc=\"发现新版本\"] < View + View > [clickable=true][desc=\"取消\"]",
+       "snapshotUrls": "https://i.gkd.li/i/35743227"
+      }
+     ],
+     "key": 1473286733
+    }
+   ]
+  },
+  {
    "id": "com.paokeji.yiqu",
    "name": "喵趣漫画",
    "groups": [
@@ -50023,10 +50066,18 @@
      "desc": "有时(大部分时候)误杀太大",
      "rules": [
       {
+       "key": 0,
        "fastQuery": true,
        "activityIds": "com.twitter.tweetdetail.TweetDetailActivity",
-       "matches": "RelativeLayout > [vid=\"content\"][visibleToUser=true]",
+       "matches": "@[clickable=true] > [text=\"显示可能的垃圾信息\"]",
        "snapshotUrls": "https://i.gkd.li/i/25461441"
+      },
+      {
+       "key": 1,
+       "activityIds": "com.x.android.main.MainActivity",
+       "matches": "@[clickable=true] > [visibleToUser=true][text=\"显示可能的垃圾信息\"]",
+       "snapshotUrls": "https://i.gkd.li/i/35738279",
+       "excludeSnapshotUrls": "https://i.gkd.li/i/35740612"
       }
      ],
      "key": 186480953
@@ -60442,6 +60493,28 @@
       }
      ],
      "key": 1504510070
+    }
+   ]
+  },
+  {
+   "id": "dulang.chatai.can",
+   "name": "AIPro",
+   "groups": [
+    {
+     "name": "通知提示-公告通知",
+     "desc": "点击[今日内不再提示]",
+     "matchTime": 10000,
+     "actionMaximum": 1,
+     "resetMatch": "app",
+     "rules": [
+      {
+       "activityIds": "com.androlua.Main",
+       "matches": "@[text=\"今日内不再提示\"] -n [text*=\"公告通知\"] < AlertDialog",
+       "snapshotUrls": "https://i.gkd.li/i/35746566",
+       "exampleUrls": "https://e.gkd.li/26e56c0f-3a9c-4ce4-87dc-9ad45980d937"
+      }
+     ],
+     "key": 1040659545
     }
    ]
   },
