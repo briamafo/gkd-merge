@@ -1,7 +1,7 @@
 {
  "id": 99,
  "name": "Merged-主流订阅合集",
- "version": 29945960,
+ "version": 29946982,
  "author": "WorkBuddy merge tool",
  "categories": [
   {
@@ -15454,7 +15454,7 @@
        ],
        "matches": [
         "[id=\"android:id/content\"][height>prev.height.plus(100)] >n [id=\"android:id/content\"][height>500]",
-        "(@[clickable=true] > [visibleToUser=true][text^=\"展开\"][text$=\"回复\" || text$=\"更多\"]) || ([clickable=true][text=\"展开\"])"
+        "(@[clickable=true] > [visibleToUser=true][text^=\"展开\"][text$=\"回复\" || text$=\"更多\"]) || ([clickable=true][text=\"展开\"][visibleToUser=true])"
        ],
        "snapshotUrls": [
         "https://i.gkd.li/i/35147917",
