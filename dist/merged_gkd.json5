@@ -1,7 +1,7 @@
 {
  "id": 99,
  "name": "Merged-主流订阅合集",
- "version": 29957045,
+ "version": 29958173,
  "author": "WorkBuddy merge tool",
  "categories": [
   {
@@ -43880,6 +43880,19 @@
       }
      ],
      "key": 1528259584
+    },
+    {
+     "name": "功能类-确认放弃绑卡支付",
+     "desc": "点击[退出]",
+     "rules": [
+      {
+       "activityIds": "com.android.ttcjpaysdk.thirdparty.front.counter.dypay.activity.DyPayStandardActivity",
+       "matches": "[desc=\"还差一步完成支付\"] +n [visibleToUser=true][desc*=\"退出\"]",
+       "snapshotUrls": "https://i.gkd.li/i/36430132",
+       "exampleUrls": "https://e.gkd.li/8d4c3564-2ed2-49d2-b9a8-2d58093e86fa"
+      }
+     ],
+     "key": 1245656796
     }
    ]
   },
